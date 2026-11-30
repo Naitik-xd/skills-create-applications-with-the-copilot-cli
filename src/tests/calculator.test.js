@@ -2,9 +2,9 @@ const assert = require("node:assert/strict");
 const { spawnSync } = require("node:child_process");
 const path = require("node:path");
 const test = require("node:test");
-const { modulo, power, squareRoot } = require("../src/calculator");
+const { modulo, power, squareRoot } = require("../calculator");
 
-const calculatorPath = path.join(__dirname, "..", "src", "calculator.js");
+const calculatorPath = path.join(__dirname, "..", "calculator.js");
 
 function runCalculator(args) {
   return spawnSync(process.execPath, [calculatorPath, ...args], {
